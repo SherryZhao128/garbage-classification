@@ -3,12 +3,12 @@ import argparse, time, shutil
 import urllib.request
 import zipfile
 from pathlib import Path
-from garbage_cv.common import ROOT, sha256, write_json
+from garbage_cv.common import ROOT, sha256, write_json, read_json
 
 __all__ = ["download", "extract"]
 SOURCES = {
     "trashnet": "https://huggingface.co/datasets/garythung/trashnet/resolve/main/dataset-resized.zip",
-    "realwaste": "https://www.kaggle.com/api/v1/datasets/download/joebeachcapital/realwaste",
+    "realwaste": "https://api.kaggle.com/v1/datasets/download/joebeachcapital/realwaste",
 }
 
 def extract(archive, target):
@@ -40,6 +40,9 @@ def download(name):
         if not zipfile.is_zipfile(partial):
             raise ValueError(f"Invalid ZIP: {partial}")
         partial.rename(archive)
+    expected = ROOT / "records" / f"{name}_archive.json"
+    if expected.exists() and sha256(archive) != read_json(expected)["sha256"]:
+        raise ValueError("Archive differs from the recorded release. Check the source version.")
     extract(archive, ROOT / "data" / "raw" / name)
     record = {"url": SOURCES[name], "sha256": sha256(archive), "bytes": archive.stat().st_size}
     write_json(ROOT / "data" / "archives" / f"{name}.json", record)

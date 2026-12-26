@@ -1,0 +1,20 @@
+{
+  "raw_decoded": 4752,
+  "excluded_conflict_groups": 0,
+  "dataset": "realwaste",
+  "unique_images": 4752,
+  "duplicates": [],
+  "label_conflicts": [],
+  "invalid": [],
+  "counts": {
+    "Cardboard": 461,
+    "Food Organics": 411,
+    "Glass": 420,
+    "Metal": 790,
+    "Miscellaneous Trash": 495,
+    "Paper": 500,
+    "Plastic": 921,
+    "Textile Trash": 318,
+    "Vegetation": 436
+  }
+}

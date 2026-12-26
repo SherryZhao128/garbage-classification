@@ -1,0 +1,146 @@
+{
+  "resnet18": {
+    "corrected": 44,
+    "regressed": 73,
+    "ci": [
+      null,
+      null
+    ],
+    "pairs": [
+      [
+        7,
+        8
+      ],
+      [
+        10,
+        7
+      ]
+    ]
+  },
+  "resnet50": {
+    "corrected": 51,
+    "regressed": 47,
+    "ci": [
+      null,
+      null
+    ],
+    "pairs": [
+      [
+        3,
+        4
+      ],
+      [
+        5,
+        5
+      ]
+    ]
+  },
+  "densenet121": {
+    "corrected": 51,
+    "regressed": 68,
+    "ci": [
+      null,
+      null
+    ],
+    "pairs": [
+      [
+        4,
+        7
+      ],
+      [
+        11,
+        6
+      ]
+    ]
+  },
+  "mobilenet_v3_large": {
+    "corrected": 48,
+    "regressed": 45,
+    "ci": [
+      null,
+      null
+    ],
+    "pairs": [
+      [
+        3,
+        6
+      ],
+      [
+        8,
+        8
+      ]
+    ]
+  },
+  "efficientnet_b0": {
+    "corrected": 0,
+    "regressed": 0,
+    "ci": [
+      null,
+      null
+    ],
+    "pairs": [
+      [
+        4,
+        2
+      ],
+      [
+        9,
+        6
+      ]
+    ]
+  },
+  "flip": {
+    "corrected": 9,
+    "regressed": 3,
+    "ci": [
+      -0.0020175603535500324,
+      0.01693206044588712
+    ],
+    "pairs": [
+      [
+        4,
+        2
+      ],
+      [
+        7,
+        5
+      ]
+    ]
+  },
+  "weight": {
+    "corrected": 7,
+    "regressed": 6,
+    "ci": [
+      -0.0110042987952495,
+      0.007366294809747373
+    ],
+    "pairs": [
+      [
+        4,
+        2
+      ],
+      [
+        8,
+        6
+      ]
+    ]
+  },
+  "both": {
+    "corrected": 12,
+    "regressed": 7,
+    "ci": [
+      -0.006479804719098039,
+      0.01660417008258602
+    ],
+    "pairs": [
+      [
+        4,
+        2
+      ],
+      [
+        6,
+        5
+      ]
+    ]
+  }
+}
