@@ -1,0 +1,70 @@
+{
+  "raw_decoded": 2527,
+  "excluded_conflict_groups": 3,
+  "dataset": "trashnet",
+  "unique_images": 2521,
+  "duplicates": [
+    {
+      "path": "data/raw/trashnet/dataset-resized/metal/metal91.jpg",
+      "label": 2,
+      "pixel_sha256": "684010bfdc81e925e7be6b70521ce2169c41e63d88a75ee7a3451683df38278d"
+    },
+    {
+      "path": "data/raw/trashnet/dataset-resized/plastic/plastic152.jpg",
+      "label": 4,
+      "pixel_sha256": "25fbdb9baa0a577acbab2a31896f96c4451d6df8b0f9f59cdf52734db579c100"
+    },
+    {
+      "path": "data/raw/trashnet/dataset-resized/plastic/plastic332.jpg",
+      "label": 4,
+      "pixel_sha256": "0d1773b331b5c727c6546f213437b508f40976b9c59e088f777eb57fbedd0548"
+    }
+  ],
+  "label_conflicts": [
+    [
+      {
+        "path": "data/raw/trashnet/dataset-resized/glass/glass115.jpg",
+        "label": 1,
+        "pixel_sha256": "684010bfdc81e925e7be6b70521ce2169c41e63d88a75ee7a3451683df38278d"
+      },
+      {
+        "path": "data/raw/trashnet/dataset-resized/metal/metal91.jpg",
+        "label": 2,
+        "pixel_sha256": "684010bfdc81e925e7be6b70521ce2169c41e63d88a75ee7a3451683df38278d"
+      }
+    ],
+    [
+      {
+        "path": "data/raw/trashnet/dataset-resized/glass/glass176.jpg",
+        "label": 1,
+        "pixel_sha256": "25fbdb9baa0a577acbab2a31896f96c4451d6df8b0f9f59cdf52734db579c100"
+      },
+      {
+        "path": "data/raw/trashnet/dataset-resized/plastic/plastic152.jpg",
+        "label": 4,
+        "pixel_sha256": "25fbdb9baa0a577acbab2a31896f96c4451d6df8b0f9f59cdf52734db579c100"
+      }
+    ],
+    [
+      {
+        "path": "data/raw/trashnet/dataset-resized/glass/glass389.jpg",
+        "label": 1,
+        "pixel_sha256": "0d1773b331b5c727c6546f213437b508f40976b9c59e088f777eb57fbedd0548"
+      },
+      {
+        "path": "data/raw/trashnet/dataset-resized/plastic/plastic332.jpg",
+        "label": 4,
+        "pixel_sha256": "0d1773b331b5c727c6546f213437b508f40976b9c59e088f777eb57fbedd0548"
+      }
+    ]
+  ],
+  "invalid": [],
+  "counts": {
+    "cardboard": 403,
+    "glass": 498,
+    "metal": 409,
+    "paper": 594,
+    "plastic": 480,
+    "trash": 137
+  }
+}
