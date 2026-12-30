@@ -6,3 +6,11 @@ data/
 runs/
 cache/
 *.zip
+# Local course submission and model artifacts
+*.docx
+*.pdf
+scripts/paper.py
+*.bundle
+*.pt
+*.pth
+*.joblib
